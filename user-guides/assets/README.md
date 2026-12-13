@@ -23,6 +23,8 @@
 | `access-gate-qr.png` | Регистрация входа | [role-vladelec.md](../ru/role-vladelec.md#propuska) |
 | `billing-tabs.png` | Коммуналка и счётчики | [role-vladelec.md](../ru/role-vladelec.md#kommunalka) |
 | `finance-turnover.png` | Сводная ведомость | [role-vladelec.md](../ru/role-vladelec.md#finansy) |
+| `finance-income.png` | Доходы | [role-vladelec.md](../ru/role-vladelec.md#finansy) |
+| `finance-analysis.png` | Сводная ведомость, блок «Анализ изменений» | [role-vladelec.md](../ru/role-vladelec.md#finansy) |
 | `sublease-workspace.png` | Субаренда | [role-vladelec.md](../ru/role-vladelec.md#subarenda) |
 | `export-1c.png` | Экспорт 1С | [role-vladelec.md](../ru/role-vladelec.md#finansy) |
 | `admin-work.png` | График работы | [role-vladelec.md](../ru/role-vladelec.md#kadry) |
